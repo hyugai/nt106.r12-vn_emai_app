@@ -1,0 +1,7 @@
+<Project>
+    <PropertyGroup Condition="'$(OS)' == 'Windows_NT'">
+        <BaseOutputPath>$(LOCALAPPDATA)\dotnet-build\$(MSBuildProjectName)\bin\</BaseOutputPath>
+        <BaseIntermediateOutputPath>$(LOCALAPPDATA)\dotnet-build\$(MSBuildProjectName)\obj\</BaseIntermediateOutputPath>
+        <DefaultItemExcludes>$(DefaultItemExcludes);**/bin/**;**/obj/**</DefaultItemExcludes>
+    </PropertyGroup>
+</Project>

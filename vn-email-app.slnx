@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/vn-email-app/vn-email-app.csproj" />
+  <Project Path="tests/vn-email-app.tests/vn-email-app.tests.csproj" />
+</Solution>
