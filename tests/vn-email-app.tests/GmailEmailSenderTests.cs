@@ -33,7 +33,10 @@ public sealed class GmailEmailSenderTests
                 ["nguoi.nhan@gmail.com", "ban.be@example.com"],
                 mime.To.Mailboxes.Select(m => m.Address).ToArray());
             Assert.Equal(email.Subject, mime.Subject);
-            Assert.Equal(email.Body, mime.TextBody);
+            Assert.Equal(
+            email.Body.ReplaceLineEndings("\n"),
+            mime.TextBody?.ReplaceLineEndings("\n")
+                );
 
             var attachment = Assert.IsAssignableFrom<MimePart>(Assert.Single(mime.Attachments));
             Assert.Equal("tài-liệu-tiếng-việt.txt", attachment.FileName);
